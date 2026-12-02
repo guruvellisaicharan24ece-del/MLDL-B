@@ -1,0 +1,7 @@
+print("Welcome to Machine Learning and Deep Learning Lab")
+
+a = 10
+b = 20
+
+print("Sum:", a + b)
+print("Average:", (a + b) / 2)
